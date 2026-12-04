@@ -42,6 +42,12 @@
     .section-head p, .muted { color:var(--muted); }
     .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:38px; align-items:center; }
     .about-panel { background:var(--paper); border-left:5px solid var(--gold); border-radius:12px; padding:27px; }
+    .ceo { background:var(--paper); }
+    .ceo-card { max-width:900px; margin:auto; display:grid; grid-template-columns:300px 1fr; gap:34px; align-items:center; background:#fff; border:1px solid #e4ebf3; border-radius:18px; padding:24px; box-shadow:0 10px 28px #0a31500d; }
+    .ceo-photo { width:100%; aspect-ratio:4/5; object-fit:cover; object-position:center 28%; border-radius:14px; display:block; }
+    .ceo-card h2 { margin:8px 0 5px; }
+    .ceo-role { color:var(--blue); font-weight:800; letter-spacing:1px; text-transform:uppercase; font-size:13px; }
+    .ceo-card p { color:var(--muted); }
     .services { background:var(--paper); }
     .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
     .card { background:white; border:1px solid #e4ebf3; border-radius:14px; padding:23px; box-shadow:0 7px 22px #0a31500a; }
@@ -60,18 +66,12 @@
     .contact-item strong { display:block; color:var(--gold); font-size:13px; text-transform:uppercase; letter-spacing:1px; }
     .contact a { color:#fff; }
     footer { background:#041c35; color:#b8c9d9; text-align:center; padding:22px; font-size:14px; }
-
     .quick-contact { position:fixed; right:18px; bottom:18px; z-index:30; display:flex; flex-direction:column; gap:10px; }
     .quick-btn { min-width:148px; display:flex; align-items:center; justify-content:center; gap:9px; padding:12px 17px; border-radius:999px; color:#fff; text-decoration:none; font-weight:800; font-size:14px; box-shadow:0 6px 20px #061d3580; transition:transform .18s ease, box-shadow .18s ease; }
     .quick-btn:hover { transform:translateY(-2px); box-shadow:0 9px 24px #061d358c; }
     .quick-btn.whatsapp { background:#159b55; }
     .quick-btn.call { background:#0878c9; }
     .quick-icon { font-size:18px; line-height:1; }
-    @media (max-width:520px) {
-      .quick-contact { right:12px; bottom:12px; }
-      .quick-btn { min-width:132px; padding:11px 14px; }
-    }
-
     @media (max-width:800px) {
       .nav { align-items:flex-start; flex-direction:column; }
       nav { gap:13px; }
@@ -79,11 +79,15 @@
       .hero { padding:62px 22px; }
       .cards { grid-template-columns:repeat(2,1fr); }
       .why-grid { grid-template-columns:repeat(2,1fr); }
+      .ceo-card { grid-template-columns:1fr; max-width:520px; }
+      .ceo-photo { max-width:300px; margin:auto; }
     }
     @media (max-width:520px) {
       .cards,.why-grid { grid-template-columns:1fr; }
       .topbar { justify-content:center; }
       nav { font-size:13px; }
+      .quick-contact { right:12px; bottom:12px; }
+      .quick-btn { min-width:132px; padding:11px 14px; }
     }
   </style>
 </head>
@@ -96,11 +100,10 @@
     <div class="nav">
       <a class="brand" href="#home"><span class="logo">S</span><span>SMARTLINK CYBER<small>&amp; PHOTOSTUDIO NJIPISHIP</small></span></a>
       <nav aria-label="Main navigation">
-        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a>
+        <a href="#home">Home</a><a href="#about">About</a><a href="#ceo">CEO</a><a href="#services">Services</a><a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
-
   <main>
     <section class="hero" id="home">
       <div class="hero-inner">
@@ -123,7 +126,6 @@
         </div>
       </div>
     </section>
-
     <section id="about">
       <div class="container about-grid">
         <div>
@@ -138,7 +140,23 @@
         </div>
       </div>
     </section>
-
+    <section class="ceo" id="ceo">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Meet our leadership</div>
+          <h2>Our Chief Executive Officer</h2>
+          <p>Meet the person leading Smartlink Cyber &amp; Photostudio Njipiship.</p>
+        </div>
+        <div class="ceo-card">
+          <img class="ceo-photo" src="ceo-ngetich-nyaberi-josephat.png" alt="Portrait of Ngetich Nyaberi Josephat, CEO of Smartlink Cyber and Photostudio Njipiship">
+          <div>
+            <div class="ceo-role">Chief Executive Officer (CEO)</div>
+            <h2>Ngetich Nyaberi Josephat</h2>
+            <p>Providing leadership for Smartlink Cyber &amp; Photostudio Njipiship, serving customers with digital, printing, ICT and photography services at Njipiship Market Centre.</p>
+          </div>
+        </div>
+      </div>
+    </section>
     <section class="services" id="services">
       <div class="container">
         <div class="section-head">
@@ -157,7 +175,6 @@
         </div>
       </div>
     </section>
-
     <section>
       <div class="container">
         <div class="section-head">
@@ -172,7 +189,6 @@
         </div>
       </div>
     </section>
-
     <section class="contact" id="contact">
       <div class="container contact-grid">
         <div class="section-head">
@@ -193,16 +209,10 @@
       </div>
     </section>
   </main>
-
   <div class="quick-contact" aria-label="Quick contact buttons">
-    <a class="quick-btn whatsapp" href="https://wa.me/254721930536?text=Hello%20Smartlink%20Cyber%20%26%20Photostudio%2C%20I%20would%20like%20to%20make%20an%20enquiry." aria-label="Chat with Smartlink on WhatsApp" title="Chat on WhatsApp">
-      <span class="quick-icon" aria-hidden="true">☏</span><span>WhatsApp</span>
-    </a>
-    <a class="quick-btn call" href="tel:+254721930536" aria-label="Call Smartlink Cyber" title="Call Smartlink">
-      <span class="quick-icon" aria-hidden="true">📞</span><span>Call Now</span>
-    </a>
+    <a class="quick-btn whatsapp" href="https://wa.me/254721930536?text=Hello%20Smartlink%20Cyber%20%26%20Photostudio%2C%20I%20would%20like%20to%20make%20an%20enquiry." aria-label="Chat with Smartlink on WhatsApp" title="Chat on WhatsApp"><span class="quick-icon" aria-hidden="true">☏</span><span>WhatsApp</span></a>
+    <a class="quick-btn call" href="tel:+254721930536" aria-label="Call Smartlink Cyber" title="Call Smartlink"><span class="quick-icon" aria-hidden="true">📞</span><span>Call Now</span></a>
   </div>
-
   <footer>© <span id="year"></span> Smartlink Cyber &amp; Photostudio Njipiship. All rights reserved.</footer>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
