@@ -1,0 +1,12 @@
+{
+  "name": "Smartlink Cyber & Photostudio Njipiship",
+  "short_name": "Smartlink",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#082b52",
+  "icons": [
+    { "src": "assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

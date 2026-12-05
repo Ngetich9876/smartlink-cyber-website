@@ -1,0 +1,5 @@
+# GitHub Pages (Jekyll) settings: keep internal documentation out of the published site.
+exclude:
+  - README.md
+  - SECURITY.md
+  - AUDIT-REPORT.md

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ngetich9876.github.io/smartlink-cyber-website/sitemap.xml
